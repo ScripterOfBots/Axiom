@@ -161,9 +161,9 @@ export const botConfig = {
   economy: {
     currency: {
       // Currency display name.
-      name: "Axiom Buck",
+      name: "Rebel Buck",
       // Plural display name.
-      namePlural: "Axiom Bucks",
+      namePlural: "Rebel Bucks",
       // Currency symbol shown in balances.
       symbol: "$",
     },
